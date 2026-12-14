@@ -117,8 +117,8 @@ window's value, and the window shows that setting locked.
 
 Everything lives in `OBS Notes` inside the Streamer.bot folder:
 
-- `OBSNotes-Settings.json`: the settings, written by the window. `uiframework.layout.json` beside it is your layout
-  of the window: theme, language, renamed or hidden pages and fields.
+- `OBSNotes-Settings.json`: the settings, written by the window. `UIFramework\uiframework.layout.json` beside it is
+  your layout of the window: theme, language, renamed or hidden pages and fields.
 - `<Game>-Notes.json`: the notes of one game.
 - `<Game>-Notes.json.bak`: every note ever added to that game, one per line, in case one was wiped by mistake.
 - `Overlay\notes_overlay.html` and `notes_state.json`: the page OBS shows and what it shows.
